@@ -4,6 +4,7 @@
 
 ```
 brew tap emcifuentesc/escriba
+brew trust emcifuentesc/escriba
 brew install --cask escriba
 ```
 
