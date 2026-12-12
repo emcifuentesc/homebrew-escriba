@@ -1,6 +1,6 @@
 cask "escriba" do
-  version "1.0.0"
-  sha256 "27ebe937f75f897338a63257496d64b2bb8a3f60095ce2d6bcb56af0553fb461"
+  version "1.1.0"
+  sha256 "1d24de3b738e5a0926d452e7991fc3f56d43a60db75c6433266eff94da536e2d"
 
   url "https://github.com/emcifuentesc/escriba/releases/download/v#{version}/Escriba-#{version}.dmg"
   name "Escriba"
